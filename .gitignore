@@ -11,3 +11,5 @@ uploads/dokumen/*
 !uploads/dokumen/.htaccess
 .DS_Store
 Thumbs.db
+
+uploads/

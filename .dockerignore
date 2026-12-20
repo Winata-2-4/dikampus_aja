@@ -17,3 +17,5 @@ uploads/tenant/*
 !uploads/tenant/.gitkeep
 uploads/dokumen/*
 !uploads/dokumen/.htaccess
+
+uploads/
