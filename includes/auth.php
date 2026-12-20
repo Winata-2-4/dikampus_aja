@@ -1,7 +1,17 @@
 <?php
 session_start();
 require_once __DIR__ . '/../config/database.php';
-define('BASE', getenv('APP_BASE') !== false ? getenv('APP_BASE') : '/dikampus_aja');
+// APP_BASE eksplisit (Docker) menang; selain itu deteksi otomatis dari DocumentRoot
+// (XAMPP htdocs/dikampus_aja -> /dikampus_aja, php -S / root web -> '').
+$base = getenv('APP_BASE');
+if ($base === false) {
+    $docRoot = realpath($_SERVER['DOCUMENT_ROOT'] ?? '');
+    $appRoot = realpath(__DIR__ . '/..');
+    $base = ($docRoot && $appRoot && str_starts_with($appRoot, $docRoot))
+        ? str_replace('\\', '/', substr($appRoot, strlen($docRoot)))
+        : '';
+}
+define('BASE', rtrim($base, '/'));
 
 function e($s) { return htmlspecialchars((string)$s, ENT_QUOTES, 'UTF-8'); }
 function rp($n) { return 'Rp' . number_format((int)$n, 0, ',', '.'); }
