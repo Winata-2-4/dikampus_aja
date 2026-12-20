@@ -1,6 +1,6 @@
 services:
   web:
-    image: ghcr.io/hilmifarelarrazak/e-commerce-kelompok-2:latest
+    image: ghcr.io/winata-2-4/dikampus_aja:latest
     container_name: app-web
     ports:
       - "80:80"
