@@ -1,0 +1,13 @@
+.env
+*.env
+!deploy/.env.example
+*.ovpn
+*.sql
+uploads/produk/*
+!uploads/produk/.gitkeep
+uploads/tenant/*
+!uploads/tenant/.gitkeep
+uploads/dokumen/*
+!uploads/dokumen/.htaccess
+.DS_Store
+Thumbs.db
