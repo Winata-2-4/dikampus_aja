@@ -9,7 +9,7 @@ $icon = ['Makanan' => '🍛', 'Minuman' => '🥤', 'ATK' => '📚', 'Fotokopi' =
 ?>
 <div class="hero dark">
     <h1>Halo, <?= e($u['nama']) ?></h1>
-    <p>Mau cari apa hari ini?</p>
+    <p>Mau cari apa hari ini , nggak ada apa apa HIHUUU?</p>
     <form class="search" action="produk.php"><input name="q" placeholder="🔍 Cari makanan, minuman, atau kebutuhan kampus"><button class="btn out">Cari</button></form>
 </div>
 <h2>Kategori</h2>
